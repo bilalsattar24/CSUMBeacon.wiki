@@ -5,4 +5,4 @@
 ### UML Diagrams
 
 **Activity UML Diagram**
-![Activity UML Diagram](http://imgur.com/IkmuIvy)
+![Activity UML Diagram](http://i.imgur.com/IkmuIvy.png)
