@@ -6,6 +6,7 @@
 ## **Sequence UML Diagram**
 
 **Sequence UML - Login**
+
 ![Sequence Login](http://i.imgur.com/C7TeIfL.png)
 
 **Sequence UML - Tour**
