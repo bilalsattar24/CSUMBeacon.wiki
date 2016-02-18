@@ -7,7 +7,7 @@
 
 **Sequence UML - Login**
 
-![Sequence Login](http://i.imgur.com/kgwxrtG.png)
+![Sequence Login](http://i.imgur.com/C7TeIfL.png)
 
 **Sequence UML - Tour**
 ![Sequence Tour](http://i.imgur.com/HlO3drd.png)
