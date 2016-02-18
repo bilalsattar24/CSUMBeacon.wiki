@@ -1,13 +1,13 @@
 ### UML Diagrams
 
 
-##**Use Case Diagrams**
+##**Use Case Diagram**
 ![UML Use Case Diagram](http://i.imgur.com/wPM8ovi.png)
 
-##**Class Diagrams**
+##**Class Diagram**
 ![UML Class Diagrams](http://i.imgur.com/nyPtXte.png)
 
-##**Activity UML Diagram**
+##**Activity UML Diagrams**
 **Login Activity**
 ![Activity Login](http://i.imgur.com/kM1bFx5.png)
 
@@ -17,7 +17,7 @@
 **Chat Activity**
 ![Activity Chat](http://i.imgur.com/eb09uUa.png)
 
-##**Sequence UML Diagram**
+##**Sequence UML Diagrams**
 
 **Sequence UML - Login**
 
