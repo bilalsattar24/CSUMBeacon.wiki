@@ -4,8 +4,3 @@
 
 ## **[UML Diagrams](https://github.com/bilalsattar24/CSUMBeacon/wiki/UML-Diagrams)**
 
-### Use Case Diagrams
-![UML Use Case Diagram](https://drive.google.com/open?id=0B85f1-FCu8LrZWxoNFFOd1REX00)
-
-### Class Diagrams
-![UML Class Diagrams](https://drive.google.com/open?id=0B85f1-FCu8LrVEZQWGhWRy1CTjg)
