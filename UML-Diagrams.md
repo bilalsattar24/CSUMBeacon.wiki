@@ -1,5 +1,12 @@
 ### UML Diagrams
 
+
+### Use Case Diagrams
+![UML Use Case Diagram](http://i.imgur.com/wPM8ovi.png)
+
+### Class Diagrams
+![UML Class Diagrams](http://i.imgur.com/nyPtXte.png)
+
 ##**Activity UML Diagram**
 **Login Activity**
 ![Activity Login](http://i.imgur.com/kM1bFx5.png)
