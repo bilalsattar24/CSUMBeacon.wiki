@@ -1,10 +1,10 @@
 ### UML Diagrams
 
 
-### Use Case Diagrams
+**## Use Case Diagrams**
 ![UML Use Case Diagram](http://i.imgur.com/wPM8ovi.png)
 
-### Class Diagrams
+**## Class Diagrams**
 ![UML Class Diagrams](http://i.imgur.com/nyPtXte.png)
 
 ##**Activity UML Diagram**
