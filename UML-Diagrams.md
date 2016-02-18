@@ -4,5 +4,9 @@
 ![Activity UML Diagram](http://i.imgur.com/7vJa6Qa.png)
 
 ## **Sequence UML Diagram**
+
 **Sequence UML - Login**
 ![Sequence Login](http://i.imgur.com/C7TeIfL.png)
+
+**Sequence UML - Tour**
+![Sequence Tour](http://i.imgur.com/HlO3drd.png)
