@@ -1,7 +1,7 @@
 ### UML Diagrams
 
 **Activity UML Diagram**
-![Activity UML Diagram](http://i.imgur.com/7vJa6Qa.png)
+![Activity UML Diagram](http://i.imgur.com/kM1bFx5.png)
 
 ## **Sequence UML Diagram**
 
