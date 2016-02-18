@@ -1,14 +1,16 @@
 ### UML Diagrams
 
-**Activity UML Diagram**
-## **Login Activity**
-![Activity UML Diagram](http://i.imgur.com/kM1bFx5.png)
+##**Activity UML Diagram**
+**Login Activity**
+![Activity Login](http://i.imgur.com/kM1bFx5.png)
 
-## **Tour Activity**
+**Tour Activity**
 ![Activity Tour](http://i.imgur.com/6yvNJtl.png)
-## **Chat Activity**
 
-## **Sequence UML Diagram**
+**Chat Activity**
+![Activity Chat](http://i.imgur.com/eb09uUa.png)
+
+##**Sequence UML Diagram**
 
 **Sequence UML - Login**
 
